@@ -47,3 +47,54 @@ java_import_host {
   name: "jasmin-jar",
   jars: ["etc/jasmin.jar"],
 }
+
+// the mainDexClasses rules
+// ============================================================
+prebuilt_etc_host {
+    name: "mainDexClasses.rules",
+    src: "etc/mainDexClasses.rules",
+}
+
+// the mainDexClassesNoAapt rules
+// ============================================================
+prebuilt_etc_host {
+    name: "mainDexClassesNoAapt.rules",
+    src: "etc/mainDexClassesNoAapt.rules",
+}
+
+// the shrinkedAndroid jar is a library used by the mainDexClasses script
+// ============================================================
+java_genrule_host {
+    name: "shrinkedAndroid-lib",
+    srcs: [
+        "shrinkedAndroid.proguard.flags",
+        ":shrinkedAndroid_public_sdk_20",
+    ],
+    tools: [
+        "proguard",
+        "ziptime",
+    ],
+    out: ["shrinkedAndroid.jar"],
+    cmd: "$(location proguard) " +
+        " -injars '$(location :shrinkedAndroid_public_sdk_20)(**/*.class)'" +
+        " -outjar $(out)" +
+        " -include $(location shrinkedAndroid.proguard.flags) &&" +
+        " $(location ziptime) $(out)",
+}
+
+java_library_host {
+    name: "shrinkedAndroid",
+    static_libs: ["shrinkedAndroid-lib"],
+}
+
+// the mainDexClasses script
+// ============================================================
+sh_binary_host {
+    name: "mainDexClasses",
+    src: "etc/mainDexClasses",
+    required: [
+        "shrinkedAndroid",
+        "mainDexClasses.rules",
+        "mainDexClassesNoAapt.rules",
+    ],
+}
