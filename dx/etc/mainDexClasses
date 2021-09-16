@@ -59,11 +59,21 @@ cd "${oldwd}"
 
 baserules="${progdir}"/mainDexClasses.rules
 if [ ! -r "${baserules}" ]; then
+    # set mainDexClasses.rules location for the Android tree case
+    baserules=`dirname "$progdir"`/etc/mainDexClasses.rules
+fi
+
+if [ ! -r "${baserules}" ]; then
     echo `basename "$prog"`": can't find mainDexClasses.rules" 1>&2
     exit 1
 fi
 
 extrarules="${progdir}"/mainDexClassesNoAapt.rules
+if [ ! -r ${extrarules} ]; then
+    # set mainDexClassesNoAapt.rules location for the Android tree case
+    extrarules=`dirname "$progdir"`/etc/mainDexClassesNoAapt.rules
+fi
+
 if [ ! -r ${extrarules} ]; then
     echo `basename "$prog"`": can't find mainDexClassesNoAapt.rules" 1>&2
     exit 1
