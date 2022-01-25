@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63289c85_ba57aead",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1071150
+      },
+      "writtenOn": "2022-01-25T13:15:21Z",
+      "side": 1,
+      "message": "I\u0027ve just tweaked this to explicitly use the same java binary when invoked. Just double checking this covers them all.",
+      "revId": "c4e2720adbbc1a22547c51ab5a41bdfed50822e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
