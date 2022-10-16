@@ -35,6 +35,11 @@ java_binary_host {
             enabled: false,
         },
     },
+    errorprone: {
+        javacflags: [
+            "-Xep:EqualsHashCode:WARN",
+        ],
+    },
 }
 
 java_binary_host {
