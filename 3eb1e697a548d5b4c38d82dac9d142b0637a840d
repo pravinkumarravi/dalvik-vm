@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b0f75db_0e75fc40",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2023-07-11T12:43:46Z",
+      "side": 1,
+      "message": "Leaving +2 to ngeoffray since I don\u0027t know the history here beyond a little bit of git digging: This was added in https://r.android.com/761861, and it apparently became unused in https://r.android.com/1838793.",
+      "revId": "3eb1e697a548d5b4c38d82dac9d142b0637a840d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
