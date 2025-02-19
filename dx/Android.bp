@@ -23,9 +23,16 @@ license {
 java_binary_host {
     name: "dx",
     wrapper: "etc/dx",
-    srcs: ["src/**/*.java"],
+    static_libs: [ "libdx" ],
     manifest: "etc/manifest.txt",
+}
+
+java_library {
+    name: "libdx",
+    srcs: ["src/**/*.java"],
+    sdk_version: "core_current",
     java_version: "1.7",
+    host_supported: true,
 }
 
 java_binary_host {
