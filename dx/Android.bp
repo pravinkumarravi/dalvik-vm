@@ -23,20 +23,27 @@ license {
 java_binary_host {
     name: "dx",
     wrapper: "etc/dx",
-    srcs: ["src/**/*.java"],
+    static_libs: ["libdx"],
     manifest: "etc/manifest.txt",
+}
+
+java_library {
+    name: "libdx",
+    srcs: ["src/**/*.java"],
+    sdk_version: "core_current",
     java_version: "1.7",
+    host_supported: true,
 }
 
 java_binary_host {
-  name: "jasmin",
-  wrapper: "etc/jasmin",
-  static_libs: [ "jasmin-jar" ],
+    name: "jasmin",
+    wrapper: "etc/jasmin",
+    static_libs: ["jasmin-jar"],
 }
 
 java_import_host {
-  name: "jasmin-jar",
-  jars: ["etc/jasmin.jar"],
+    name: "jasmin-jar",
+    jars: ["etc/jasmin.jar"],
 }
 
 filegroup {
