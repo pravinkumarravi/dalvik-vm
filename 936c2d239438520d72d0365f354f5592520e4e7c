@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6849b9c_d8209f3a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1056183
+      },
+      "writtenOn": "2025-02-20T16:01:49Z",
+      "side": 1,
+      "message": "This seems reasonable to me, but this is no longer used by the external build tooling (long superseded by D8) so I refer to the ART team",
+      "revId": "936c2d239438520d72d0365f354f5592520e4e7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
