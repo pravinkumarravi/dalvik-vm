@@ -16,6 +16,24 @@
       "message": "This seems reasonable to me, but this is no longer used by the external build tooling (long superseded by D8) so I refer to the ART team",
       "revId": "936c2d239438520d72d0365f354f5592520e4e7c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2395aacd_58174c5a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1061009
+      },
+      "writtenOn": "2025-02-27T10:18:03Z",
+      "side": 1,
+      "message": "external/dexmaker currently has has a prebuilt copy of this checked in here: https://cs.android.com/android/platform/superproject/main/+/main:external/dexmaker/lib",
+      "parentUuid": "b6849b9c_d8209f3a",
+      "revId": "936c2d239438520d72d0365f354f5592520e4e7c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
