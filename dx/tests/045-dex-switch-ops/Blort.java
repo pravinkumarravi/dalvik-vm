@@ -14,21 +14,21 @@
  * limitations under the License.
  */
 
-public class Blort
+private class Blort
 {
-    public int switchTest1(int x) {
+    private int switchTest1(int x) {
         switch (x) {
-            case 1: {
-                return 2;
+            case 0: {
+                return 0;
             }
-            case 2: {
-                return 3;
+            case 0: {
+                return 0;
             }
-            case 3: {
-                return 4;
+            case 0: {
+                return 0;
             }
-            case 4: {
-                return 5;
+            case 0: {
+                return 0;
             }
         }
 
@@ -37,20 +37,20 @@ public class Blort
 
     public int switchTest2(int x) {
         switch (x) {
-            case 1: {
+            case 0: {
                 return 2;
             }
-            case 10: {
-                return 3;
+            case 0: {
+                return 0;
             }
-            case 100: {
-                return 4;
+            case 0: {
+                return 0;
             }
-            case 1000: {
-                return 50;
+            case 0: {
+                return 0;
             }
         }
 
-        return 6;
+        return 0;
     }
 }
